@@ -1,0 +1,12 @@
+Nmap scan report for 192.168.1.100
+Host is up (0.00s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+2869/tcp open  icslap
+7070/tcp open  realserver
+8090/tcp open  opsmessaging
+
+Nmap done: 1 IP address (1 host up) scanned in 2.28 seconds
